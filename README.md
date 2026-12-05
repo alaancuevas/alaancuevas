@@ -1,11 +1,8 @@
-# Alan Roy Cuevas
+<p><img src="assets/banner.png" alt="Buenos Aires, Argentina. Hi, I'm Alan Roy. Software Developer · AI Engineering, with a focus on security. I build custom applications, working directly with each client, from the first conversation to delivery." width="830"></p>
 
-Software developer in Buenos Aires, working with AI engineering. I design the solution and make the decisions, review every change, and nothing counts as done until a test confirms it.
+<p>
+<a href="https://aroycuevas.github.io/portfolio/projects/"><img src="assets/btn-projects.png" alt="See projects" height="44"></a>&nbsp;
+<a href="https://www.linkedin.com/in/alan-roy-cuevas"><img src="assets/btn-linkedin.png" alt="LinkedIn" height="44"></a>
+</p>
 
-**Languages:** JavaScript, TypeScript, Python, C++, Java, HTML, CSS\
-**Backend:** Node.js, Express, Socket.IO, FastAPI\
-**Databases:** SQLite, LanceDB\
-**AI engineering:** Evals, MCP, RAG, LanceDB, Claude Code, OpenRouter\
-**Tools:** Git, GitHub Actions, Playwright
-
-Open to software developer roles: on-site, hybrid or remote. [Portfolio](https://aroycuevas.github.io/portfolio) · [LinkedIn](https://www.linkedin.com/in/alan-roy-cuevas)
+**Stack:** JavaScript, TypeScript, Python · Node.js, FastAPI · SQLite, LanceDB · Evals, MCP, RAG · Playwright, GitHub Actions
